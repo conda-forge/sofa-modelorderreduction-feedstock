@@ -1,6 +1,6 @@
 context:
   name: sofa-modelorderreduction
-  version: "25.12.00"
+  version: "26.06"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/SofaDefrost/ModelOrderReduction/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: cc7946a6acc7f3c082c131cfd82797dd95f0ebe6c1808018939f3b7e34afe8a0
+  sha256: 891eeadf011a71339ac1b15c3c8df7de5e0296c8de25c35e2ab4f46b7e972004
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:

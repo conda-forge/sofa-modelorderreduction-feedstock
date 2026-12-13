@@ -12,7 +12,7 @@ source:
   sha256: cc7946a6acc7f3c082c131cfd82797dd95f0ebe6c1808018939f3b7e34afe8a0
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -30,6 +30,7 @@ requirements:
     - sofa-python3 ${{ major_minor }}.*
     - python
     - pybind11
+    - pybind11-abi
   run:
     # sofa-modelorderreduction is a devel library so it needs sofa-devel at runtime
     - sofa-devel ${{ major_minor }}.*
